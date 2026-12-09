@@ -1,0 +1,41 @@
+﻿Setting,Model,Method,Transfers,Full weight (alpha=1) %,Fallback weight %,Zero weight (alpha=0) %,Fallback alpha (mean ± std),Fallback alpha min,Fallback alpha max,Fallback beta (mean ± std),Mean applied alpha (all transfers)
+Controlled,MLP,PDFL (proposed),1408,96.7,3.2,0.1,0.394 ± 0.027,0.348,0.479,0.606 ± 0.027,0.979
+Controlled,MLP,PDFL-Uniform,1408,96.9,2.4,0.6,0.500 ± 0.000,0.5,0.5,0.500 ± 0.000,0.982
+Controlled,MLP,Vanilla Sequential,1432,100.0,0.0,0.0,,,,,1.0
+Controlled,MLP,Robust Sequential,1432,79.1,0.0,20.9,,,,,0.791
+Controlled,MiniTab Transformer,PDFL (proposed),1408,92.5,7.5,0.0,0.353 ± 0.057,0.214,0.449,0.647 ± 0.057,0.952
+Controlled,MiniTab Transformer,PDFL-Uniform,1408,92.5,5.6,1.8,0.500 ± 0.000,0.5,0.5,0.500 ± 0.000,0.953
+Controlled,MiniTab Transformer,Vanilla Sequential,1432,100.0,0.0,0.0,,,,,1.0
+Controlled,MiniTab Transformer,Robust Sequential,1432,69.3,0.0,30.7,,,,,0.693
+NLR,MLP,PDFL (proposed),1408,96.8,3.2,0.0,0.200 ± 0.041,0.118,0.259,0.800 ± 0.041,0.974
+NLR,MLP,PDFL-Uniform,1408,97.6,2.4,0.0,0.500 ± 0.000,0.5,0.5,0.500 ± 0.000,0.988
+NLR,MLP,Vanilla Sequential,1432,100.0,0.0,0.0,,,,,1.0
+NLR,MLP,Robust Sequential,1432,10.7,0.0,89.3,,,,,0.107
+NLR,MiniTab Transformer,PDFL (proposed),1408,98.9,1.1,0.0,0.352 ± 0.037,0.274,0.41,0.648 ± 0.037,0.993
+NLR,MiniTab Transformer,PDFL-Uniform,1408,98.9,1.1,0.1,0.500 ± 0.000,0.5,0.5,0.500 ± 0.000,0.994
+NLR,MiniTab Transformer,Vanilla Sequential,1432,100.0,0.0,0.0,,,,,1.0
+NLR,MiniTab Transformer,Robust Sequential,1432,46.8,0.0,53.2,,,,,0.468
+NLR day-ahead,MLP,PDFL (proposed),1408,100.0,0.0,0.0,,,,,1.0
+NLR day-ahead,MLP,PDFL-Uniform,1408,100.0,0.0,0.0,,,,,1.0
+NLR day-ahead,MLP,Vanilla Sequential,1432,100.0,0.0,0.0,,,,,1.0
+NLR day-ahead,MLP,Robust Sequential,1432,78.7,0.0,21.3,,,,,0.787
+NLR day-ahead,MiniTab Transformer,PDFL (proposed),1408,99.2,0.8,0.0,0.393 ± 0.020,0.361,0.434,0.607 ± 0.020,0.995
+NLR day-ahead,MiniTab Transformer,PDFL-Uniform,1408,99.3,0.7,0.0,0.500 ± 0.000,0.5,0.5,0.500 ± 0.000,0.996
+NLR day-ahead,MiniTab Transformer,Vanilla Sequential,1432,100.0,0.0,0.0,,,,,1.0
+NLR day-ahead,MiniTab Transformer,Robust Sequential,1432,70.6,0.0,29.4,,,,,0.706
+NLR week-ahead,MLP,PDFL (proposed),1408,100.0,0.0,0.0,,,,,1.0
+NLR week-ahead,MLP,PDFL-Uniform,1408,100.0,0.0,0.0,,,,,1.0
+NLR week-ahead,MLP,Vanilla Sequential,1432,100.0,0.0,0.0,,,,,1.0
+NLR week-ahead,MLP,Robust Sequential,1432,76.0,0.0,24.0,,,,,0.76
+NLR week-ahead,MiniTab Transformer,PDFL (proposed),1408,100.0,0.0,0.0,,,,,1.0
+NLR week-ahead,MiniTab Transformer,PDFL-Uniform,1408,100.0,0.0,0.0,,,,,1.0
+NLR week-ahead,MiniTab Transformer,Vanilla Sequential,1432,100.0,0.0,0.0,,,,,1.0
+NLR week-ahead,MiniTab Transformer,Robust Sequential,1432,70.5,0.0,29.5,,,,,0.705
+NLR 8-node ring,MLP,PDFL (proposed),2076,93.3,6.7,0.0,0.245 ± 0.052,0.128,0.346,0.755 ± 0.052,0.949
+NLR 8-node ring,MLP,PDFL-Uniform,2076,92.6,6.7,0.7,0.500 ± 0.000,0.5,0.5,0.500 ± 0.000,0.96
+NLR 8-node ring,MLP,Vanilla Sequential,2097,100.0,0.0,0.0,,,,,1.0
+NLR 8-node ring,MLP,Robust Sequential,2097,39.3,0.0,60.7,,,,,0.393
+NLR 8-node ring,MiniTab Transformer,PDFL (proposed),2079,96.6,3.1,0.2,0.348 ± 0.108,0.123,0.483,0.652 ± 0.108,0.977
+NLR 8-node ring,MiniTab Transformer,PDFL-Uniform,2079,97.1,2.5,0.3,0.500 ± 0.000,0.5,0.5,0.500 ± 0.000,0.984
+NLR 8-node ring,MiniTab Transformer,Vanilla Sequential,2097,100.0,0.0,0.0,,,,,1.0
+NLR 8-node ring,MiniTab Transformer,Robust Sequential,2097,31.7,0.0,68.3,,,,,0.317

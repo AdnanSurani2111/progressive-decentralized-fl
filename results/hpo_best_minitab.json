@@ -1,0 +1,7 @@
+{
+  "arch_embed_dim": 32,
+  "arch_num_heads": 4,
+  "arch_depth": 2,
+  "arch_dropout": 0.09487569349550525,
+  "opt_lr": 0.0019299324465594356
+}

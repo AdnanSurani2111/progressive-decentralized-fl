@@ -1,0 +1,11 @@
+<python-user-site>\site-packages\transformers\utils\generic.py:441: UserWarning: torch.utils._pytree._register_pytree_node is deprecated. Please use torch.utils._pytree.register_pytree_node instead.
+  _torch_pytree._register_pytree_node(
+
+=== dfedprox | mlp | seed 4 ===
+  Electrolyzer_1 R²=0.8660 RMSE=1.1836
+  Electrolyzer_2 R²=0.8516 RMSE=1.2457
+  Electrolyzer_3 R²=0.8462 RMSE=1.2679
+  Electrolyzer_4 R²=0.8630 RMSE=1.1966
+  done in 51.0s
+
+All finished. Final table -> <repo>\results_v3/runs/mlp_dfedprox_s4\final_results.csv

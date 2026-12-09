@@ -1,0 +1,23 @@
+
+=== dfedavg | mlp | seed 0 ===
+  Electrolyzer_1 R²=0.9530 RMSE=0.7014
+  Electrolyzer_2 R²=0.9484 RMSE=0.7348
+  Electrolyzer_3 R²=0.9501 RMSE=0.7222
+  Electrolyzer_4 R²=0.9511 RMSE=0.7149
+  done in 34.8s
+
+=== dfedavg | mlp | seed 1 ===
+  Electrolyzer_1 R²=0.8866 RMSE=1.0891
+  Electrolyzer_2 R²=0.8730 RMSE=1.1523
+  Electrolyzer_3 R²=0.8621 RMSE=1.2006
+  Electrolyzer_4 R²=0.8817 RMSE=1.1123
+  done in 32.8s
+
+=== dfedavg | mlp | seed 2 ===
+  Electrolyzer_1 R²=0.9252 RMSE=0.8846
+  Electrolyzer_2 R²=0.9099 RMSE=0.9704
+  Electrolyzer_3 R²=0.9218 RMSE=0.9040
+  Electrolyzer_4 R²=0.9253 RMSE=0.8840
+  done in 32.8s
+
+All finished. Final table -> <repo>\results_v3/runs/mlp_dfedavg\final_results.csv

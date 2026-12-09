@@ -1,0 +1,39 @@
+Setting,Model,Phase,PDFL (proposed),PDFL-Uniform,Vanilla Sequential,Robust Sequential,D-FedAvg,D-FedProx
+Controlled data,MLP,2,0.6971,0.6937,0.6913,0.6943,0.6013,0.6073
+Controlled data,MLP,3,0.88,0.8812,0.8816,0.8759,0.7847,0.7793
+Controlled data,MLP,4,0.9363,0.9344,0.9357,0.8209,0.9035,0.9021
+Controlled data,MiniTab Transformer,2,0.4138,0.4151,0.3771,0.4084,0.3594,0.3725
+Controlled data,MiniTab Transformer,3,0.7344,0.7334,0.7621,0.6955,0.6097,0.6222
+Controlled data,MiniTab Transformer,4,0.953,0.9536,0.9486,0.6761,0.8816,0.8827
+NLR data,MLP,2,0.9709,0.9709,0.9708,0.923,0.9752,0.9706
+NLR data,MLP,3,0.9537,0.9552,0.9515,0.8199,0.9594,0.9551
+NLR data,MLP,4,0.9528,0.955,0.9554,0.7446,0.932,0.9534
+NLR data,MiniTab Transformer,2,0.8493,0.8514,0.8703,0.7843,0.8285,0.8289
+NLR data,MiniTab Transformer,3,0.9393,0.9398,0.9364,0.8249,0.9282,0.9302
+NLR data,MiniTab Transformer,4,0.978,0.9788,0.9786,0.6446,0.9744,0.9758
+"NLR data, eight-node ring",MLP,2,0.9513,0.9513,0.9602,0.9114,0.9526,0.947
+"NLR data, eight-node ring",MLP,3,0.9649,0.9649,0.9648,0.8796,0.9665,0.9619
+"NLR data, eight-node ring",MLP,4,0.9429,0.9441,0.9426,0.8699,0.9643,0.9652
+"NLR data, eight-node ring",MLP,5,0.935,0.9419,0.9328,0.7689,0.9526,0.9554
+"NLR data, eight-node ring",MLP,6,0.9136,0.9124,0.9276,0.6994,0.9304,0.9417
+"NLR data, eight-node ring",MLP,7,0.9118,0.9246,0.9377,0.6547,0.9069,0.9318
+"NLR data, eight-node ring",MLP,8,0.9271,0.9268,0.9424,0.6239,0.8862,0.929
+"NLR data, eight-node ring",MiniTab Transformer,2,-0.0139,-0.0319,-0.1564,-0.2591,-0.1306,-0.092
+"NLR data, eight-node ring",MiniTab Transformer,3,0.8417,0.8317,0.6958,0.1433,0.7755,0.7945
+"NLR data, eight-node ring",MiniTab Transformer,4,0.852,0.8711,0.8392,0.1245,0.8286,0.8333
+"NLR data, eight-node ring",MiniTab Transformer,5,0.935,0.9356,0.9407,0.1594,0.8855,0.8988
+"NLR data, eight-node ring",MiniTab Transformer,6,0.9393,0.9333,0.9231,0.1647,0.8607,0.8869
+"NLR data, eight-node ring",MiniTab Transformer,7,0.9461,0.9454,0.9235,0.0436,0.8735,0.8633
+"NLR data, eight-node ring",MiniTab Transformer,8,0.9654,0.965,0.9597,-0.0087,0.9112,0.9084
+NLR day-ahead forecasting,MLP,2,0.9627,0.9627,0.9635,0.9014,0.9607,0.961
+NLR day-ahead forecasting,MLP,3,0.9597,0.9597,0.9582,0.9618,0.9644,0.9639
+NLR day-ahead forecasting,MLP,4,0.9582,0.9582,0.9586,0.9587,0.9631,0.9638
+NLR day-ahead forecasting,MiniTab Transformer,2,0.9624,0.9626,0.9582,0.9621,0.9404,0.9423
+NLR day-ahead forecasting,MiniTab Transformer,3,0.9701,0.9701,0.9697,0.9667,0.9712,0.9712
+NLR day-ahead forecasting,MiniTab Transformer,4,0.9707,0.9708,0.9704,0.9683,0.9711,0.9713
+NLR week-ahead forecasting,MLP,2,0.9615,0.9615,0.9609,0.8938,0.9589,0.9589
+NLR week-ahead forecasting,MLP,3,0.9601,0.9601,0.9615,0.9625,0.9641,0.9642
+NLR week-ahead forecasting,MLP,4,0.9584,0.9584,0.9597,0.9591,0.9635,0.9641
+NLR week-ahead forecasting,MiniTab Transformer,2,0.9545,0.9545,0.9519,0.9569,0.941,0.9418
+NLR week-ahead forecasting,MiniTab Transformer,3,0.9698,0.9698,0.9691,0.9679,0.9708,0.9707
+NLR week-ahead forecasting,MiniTab Transformer,4,0.97,0.97,0.9691,0.968,0.9708,0.9709

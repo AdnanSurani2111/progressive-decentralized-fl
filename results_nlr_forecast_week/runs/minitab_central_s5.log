@@ -1,0 +1,8 @@
+<python-user-site>\site-packages\transformers\utils\generic.py:441: UserWarning: torch.utils._pytree._register_pytree_node is deprecated. Please use torch.utils._pytree.register_pytree_node instead.
+  _torch_pytree._register_pytree_node(
+
+=== central | minitab | seed 5 ===
+  Centralized    R²=0.9671 RMSE=1.1915
+  done in 1024.1s
+
+All finished. Final table -> <repo>\results_nlr_forecast_week/runs/minitab_central_s5\final_results.csv

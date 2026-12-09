@@ -1,0 +1,11 @@
+<python-user-site>\site-packages\transformers\utils\generic.py:441: UserWarning: torch.utils._pytree._register_pytree_node is deprecated. Please use torch.utils._pytree.register_pytree_node instead.
+  _torch_pytree._register_pytree_node(
+
+=== cwt_robust | minitab | seed 6 ===
+  Electrolyzer_1 R²=0.9694 RMSE=1.1502
+  Electrolyzer_2 R²=0.9694 RMSE=1.1502
+  Electrolyzer_3 R²=0.9686 RMSE=1.1643
+  Electrolyzer_4 R²=0.9711 RMSE=1.1176
+  done in 762.5s
+
+All finished. Final table -> <repo>\results_nlr_forecast_day/runs/minitab_cwt_robust_s6\final_results.csv

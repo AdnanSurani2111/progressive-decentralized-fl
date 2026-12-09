@@ -1,0 +1,5 @@
+Strategy,Model,Seed,Node,Epochs_Run,Expected,Grad_Steps,Train_Calls,Match
+local,mlp,3,Electrolyzer_1,300,450,9900,1,False
+local,mlp,3,Electrolyzer_2,300,300,9900,1,True
+local,mlp,3,Electrolyzer_3,300,200,45300,1,False
+local,mlp,3,Electrolyzer_4,300,100,32100,1,False

@@ -1,0 +1,11 @@
+<python-user-site>\site-packages\transformers\utils\generic.py:441: UserWarning: torch.utils._pytree._register_pytree_node is deprecated. Please use torch.utils._pytree.register_pytree_node instead.
+  _torch_pytree._register_pytree_node(
+
+=== dfedavg | minitab | seed 4 ===
+  Electrolyzer_1 R²=0.9064 RMSE=0.9891
+  Electrolyzer_2 R²=0.8969 RMSE=1.0383
+  Electrolyzer_3 R²=0.9469 RMSE=0.7452
+  Electrolyzer_4 R²=0.9450 RMSE=0.7581
+  done in 235.4s
+
+All finished. Final table -> <repo>\results_v3/runs/minitab_dfedavg_s4\final_results.csv

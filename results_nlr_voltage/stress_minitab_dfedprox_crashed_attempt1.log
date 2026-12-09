@@ -1,0 +1,24 @@
+<python-user-site>\site-packages\transformers\utils\generic.py:441: UserWarning: torch.utils._pytree._register_pytree_node is deprecated. Please use torch.utils._pytree.register_pytree_node instead.
+  _torch_pytree._register_pytree_node(
+dfedprox 0 0.7413795789082845
+dfedprox 1 0.7331451972325643
+Traceback (most recent call last):
+  File "<repo>\stress_v3.py", line 28, in <module>
+    out = ARMS[a.strategy](a.model, s)
+  File "<repo>\stress_v3.py", line 19, in <lambda>
+    "dfedprox": lambda m, s: run_dfedavg(m, s, prox_mu=config.FEDPROX_MU,
+  File "<repo>\pdfl\strategies.py", line 373, in run_dfedavg
+    hist = n.train_local(config.EPOCHS_PER_ROUND,
+  File "<repo>\pdfl\node.py", line 183, in train_local
+    self.optimizer.step()
+  File "<python-user-site>\site-packages\torch\optim\optimizer.py", line 385, in wrapper
+    out = func(*args, **kwargs)
+  File "<python-user-site>\site-packages\torch\optim\optimizer.py", line 76, in _use_grad
+    ret = func(self, *args, **kwargs)
+  File "<python-user-site>\site-packages\torch\optim\adam.py", line 166, in step
+    adam(
+  File "<python-user-site>\site-packages\torch\optim\adam.py", line 316, in adam
+    func(params,
+  File "<python-user-site>\site-packages\torch\optim\adam.py", line 382, in _single_tensor_adam
+    if torch.is_complex(param):
+TypeError: 'float' object is not callable

@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+# job bookkeeping written by run_jobs_v4.sh
+jobs_v4.done
+jobs_v4.failed
+# working folders created by some scripts
+shared_weights*/
+# data are not distributed with this repository
+data_controlled/*
+!data_controlled/README.md
+data_nlr/*
+!data_nlr/README.md
+nlr_raw/*
+!nlr_raw/README.md
+**/predictions/
+results_*/data/
+# LaTeX outputs are not kept in this repository
+*.tex

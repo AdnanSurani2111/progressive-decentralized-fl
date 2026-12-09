@@ -1,0 +1,5 @@
+Model,Strategy,adopt,fusion,cycle_avg,init,Reject,Alpha_min,Alpha_max,Fallback_phase,Fallback_nodes,reject
+minitab,pdfl,1303,105,72,24,72,0.214371,0.448728,"{3: 88, 2: 10, 4: 7}","{'Electrolyzer_3': 90, 'Electrolyzer_2': 8, 'Electrolyzer_1': 7}",
+minitab,pdfl_uniform,1303,79,72,24,98,0.5,0.5,"{3: 64, 2: 8, 4: 7}","{'Electrolyzer_3': 66, 'Electrolyzer_1': 7, 'Electrolyzer_2': 6}",26.0
+mlp,pdfl,1361,45,72,24,74,0.34846,0.479258,"{2: 30, 3: 15}","{'Electrolyzer_2': 30, 'Electrolyzer_3': 13, 'Electrolyzer_1': 2}",2.0
+mlp,pdfl_uniform,1365,34,72,24,81,0.5,0.5,"{2: 22, 3: 12}","{'Electrolyzer_2': 22, 'Electrolyzer_3': 10, 'Electrolyzer_1': 2}",9.0

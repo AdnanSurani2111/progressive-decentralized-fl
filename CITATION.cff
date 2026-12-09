@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "PDFL: progressive decentralized federated learning with verification-weighted ring fusion"
+type: software
+license: MIT
+authors:
+  - family-names: Ejaz
+    given-names: Muhammad Adnan
+  - family-names: Naqvi
+    given-names: Syed Shehryar Ali
+  - family-names: Khan
+    given-names: Murad Ali
+  - family-names: Faseeh
+    given-names: Muhammad
+  - family-names: Ahmad
+    given-names: Qazi Waqas
+  - family-names: Kim
+    given-names: Do-Hyeun
+preferred-citation:
+  type: article
+  title: "Progressive decentralized federated learning with verification-weighted ring fusion for hydrogen production prediction in staged electrolyzer networks"
+  authors:
+    - family-names: Ejaz
+      given-names: Muhammad Adnan
+    - family-names: Naqvi
+      given-names: Syed Shehryar Ali
+    - family-names: Khan
+      given-names: Murad Ali
+    - family-names: Faseeh
+      given-names: Muhammad
+    - family-names: Ahmad
+      given-names: Qazi Waqas
+    - family-names: Kim
+      given-names: Do-Hyeun
+  journal: "Knowledge-Based Systems"
+  status: submitted

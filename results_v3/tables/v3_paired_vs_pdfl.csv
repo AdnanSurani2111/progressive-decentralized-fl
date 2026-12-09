@@ -1,0 +1,9 @@
+Model,Baseline,Seed0,Seed1,Seed2,Mean,Std,Wins
+MLP,PDFL-Uniform,0.0,0.0,0.0,0.0,0.0,0/3
+MLP,Vanilla Sequential,0.0109,-0.0067,-0.0028,0.0005,0.0092,1/3
+MLP,D-FedAvg,0.0186,0.074,0.0384,0.0436,0.0281,3/3
+MLP,D-FedProx,0.0149,0.1003,0.0312,0.0488,0.0453,3/3
+MiniTab Transformer,PDFL-Uniform,0.009,0.0003,0.0003,0.0032,0.005,3/3
+MiniTab Transformer,Vanilla Sequential,0.0127,0.0021,0.0019,0.0056,0.0062,3/3
+MiniTab Transformer,D-FedAvg,0.0988,0.0346,0.033,0.0555,0.0376,3/3
+MiniTab Transformer,D-FedProx,0.0934,0.0358,0.0346,0.0546,0.0336,3/3

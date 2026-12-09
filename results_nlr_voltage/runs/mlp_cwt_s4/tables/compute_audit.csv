@@ -1,0 +1,5 @@
+Strategy,Model,Seed,Node,Epochs_Run,Expected,Grad_Steps,Train_Calls,Match
+cwt,mlp,4,Electrolyzer_1,450,450,45450,61,True
+cwt,mlp,4,Electrolyzer_2,300,300,27300,60,True
+cwt,mlp,4,Electrolyzer_3,200,200,12200,40,True
+cwt,mlp,4,Electrolyzer_4,100,100,10100,20,True

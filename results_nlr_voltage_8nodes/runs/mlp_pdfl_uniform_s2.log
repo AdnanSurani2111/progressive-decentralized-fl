@@ -1,0 +1,15 @@
+<python-user-site>\site-packages\transformers\utils\generic.py:441: UserWarning: torch.utils._pytree._register_pytree_node is deprecated. Please use torch.utils._pytree.register_pytree_node instead.
+  _torch_pytree._register_pytree_node(
+
+=== pdfl_uniform | mlp | seed 2 ===
+  Electrolyzer_1 R²=0.9684 RMSE=1.0371
+  Electrolyzer_2 R²=0.9684 RMSE=1.0375
+  Electrolyzer_3 R²=0.9670 RMSE=1.0607
+  Electrolyzer_4 R²=0.9670 RMSE=1.0607
+  Electrolyzer_5 R²=0.9684 RMSE=1.0386
+  Electrolyzer_6 R²=0.9684 RMSE=1.0386
+  Electrolyzer_7 R²=0.9582 RMSE=1.1936
+  Electrolyzer_8 R²=0.9499 RMSE=1.3071
+  done in 354.8s
+
+All finished. Final table -> <repo>\results_nlr_voltage_8nodes/runs/mlp_pdfl_uniform_s2\final_results.csv

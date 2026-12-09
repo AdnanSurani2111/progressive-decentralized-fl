@@ -1,0 +1,8 @@
+<python-user-site>\site-packages\transformers\utils\generic.py:441: UserWarning: torch.utils._pytree._register_pytree_node is deprecated. Please use torch.utils._pytree.register_pytree_node instead.
+  _torch_pytree._register_pytree_node(
+
+=== central | mlp | seed 2 ===
+  Centralized    R²=0.9679 RMSE=1.1784
+  done in 203.9s
+
+All finished. Final table -> <repo>\results_nlr_forecast_day/runs/mlp_central_s2\final_results.csv

@@ -1,0 +1,11 @@
+<python-user-site>\site-packages\transformers\utils\generic.py:441: UserWarning: torch.utils._pytree._register_pytree_node is deprecated. Please use torch.utils._pytree.register_pytree_node instead.
+  _torch_pytree._register_pytree_node(
+
+=== dfedavg | mlp | seed 7 ===
+  Electrolyzer_1 R²=0.9813 RMSE=0.9159
+  Electrolyzer_2 R²=0.9758 RMSE=1.0411
+  Electrolyzer_3 R²=0.9759 RMSE=1.0407
+  Electrolyzer_4 R²=0.9721 RMSE=1.1193
+  done in 148.4s
+
+All finished. Final table -> <repo>\results_nlr_voltage/runs/mlp_dfedavg_s7\final_results.csv

@@ -1,0 +1,11 @@
+<python-user-site>\site-packages\transformers\utils\generic.py:441: UserWarning: torch.utils._pytree._register_pytree_node is deprecated. Please use torch.utils._pytree.register_pytree_node instead.
+  _torch_pytree._register_pytree_node(
+
+=== cwt_robust | mlp | seed 2 ===
+  Electrolyzer_1 R²=0.9361 RMSE=1.6933
+  Electrolyzer_2 R²=0.9487 RMSE=1.5175
+  Electrolyzer_3 R²=0.8252 RMSE=2.8009
+  Electrolyzer_4 R²=0.4416 RMSE=5.0053
+  done in 152.0s
+
+All finished. Final table -> <repo>\results_nlr_voltage/runs/mlp_cwt_robust_s2\final_results.csv

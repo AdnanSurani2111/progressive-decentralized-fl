@@ -1,0 +1,10 @@
+Model,Strategy,Seed,Node,R2
+minitab,dfedprox,0,Electrolyzer_1,0.5549482107162476
+minitab,dfedprox,0,Electrolyzer_2,0.5102121829986572
+minitab,dfedprox,0,Electrolyzer_4,0.05699998140335083
+minitab,dfedprox,1,Electrolyzer_1,0.6138989925384521
+minitab,dfedprox,1,Electrolyzer_2,0.6685140132904053
+minitab,dfedprox,1,Electrolyzer_4,0.3881400227546692
+minitab,dfedprox,2,Electrolyzer_1,0.7323969602584839
+minitab,dfedprox,2,Electrolyzer_2,0.7218437194824219
+minitab,dfedprox,2,Electrolyzer_4,0.2890598177909851

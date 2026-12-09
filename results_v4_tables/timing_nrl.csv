@@ -1,0 +1,9 @@
+Dataset,Model,Node,Train_records,Calibration_records,Check_ms,Round_training_ms,Check_share_%,Params,Model_kB
+nrl,mlp,Electrolyzer_1,6424,197,1.7,341.0,0.5,4929,19.7
+nrl,mlp,Electrolyzer_2,2887,197,1.7,286.7,0.59,4929,19.7
+nrl,mlp,Electrolyzer_3,1924,197,1.7,195.1,0.87,4929,19.7
+nrl,mlp,Electrolyzer_4,1601,197,1.7,315.7,0.54,4929,19.7
+nrl,minitab,Electrolyzer_1,6424,197,26.71,3480.7,0.77,26081,104.3
+nrl,minitab,Electrolyzer_2,2887,197,26.71,2043.6,1.31,26081,104.3
+nrl,minitab,Electrolyzer_3,1924,197,26.71,1355.8,1.97,26081,104.3
+nrl,minitab,Electrolyzer_4,1601,197,26.71,1680.3,1.59,26081,104.3

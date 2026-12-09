@@ -1,0 +1,25 @@
+﻿Dataset,Model,Fault,Seeds,Transfers from faulty node,Full weight (alpha=1),Inverse-error weight,Zero weight (alpha=0),Inverse-error alpha (mean ± std),alpha min,alpha max,Inverse-error beta (mean ± std),Mean applied alpha (all transfers from faulty node),Transfers checked (all senders),Rule violations
+Controlled,MLP,Noise 0.1 at E3,3,117,101,16,0,0.292 ± 0.060,0.153,0.401,0.708 ± 0.060,0.903,528,0
+Controlled,MLP,Noise 1 at E3,3,117,0,115,2,0.044 ± 0.059,0.002,0.418,0.956 ± 0.059,0.044,636,0
+Controlled,MLP,Noise 3 at E3,3,117,0,117,0,0.001 ± 0.003,0.0,0.031,0.999 ± 0.003,0.001,636,0
+Controlled,MLP,Sign flip at E3,3,117,0,111,6,0.002 ± 0.001,0.0,0.005,0.998 ± 0.001,0.002,636,0
+Controlled,MLP,Stale at E3,3,117,117,0,0,,,,,1.0,528,0
+Controlled,MLP,Noise 1 at E2,3,177,0,170,7,0.060 ± 0.056,0.003,0.238,0.940 ± 0.056,0.057,642,0
+Controlled,MiniTab Transformer,Noise 0.1 at E3,3,117,97,20,0,0.290 ± 0.063,0.125,0.37,0.710 ± 0.063,0.879,528,0
+Controlled,MiniTab Transformer,Noise 1 at E3,3,117,0,100,17,0.113 ± 0.081,0.008,0.342,0.887 ± 0.081,0.097,618,0
+Controlled,MiniTab Transformer,Noise 3 at E3,3,117,0,77,40,0.040 ± 0.075,0.001,0.464,0.960 ± 0.075,0.026,636,0
+Controlled,MiniTab Transformer,Sign flip at E3,3,117,0,92,25,0.009 ± 0.005,0.002,0.02,0.991 ± 0.005,0.007,636,0
+Controlled,MiniTab Transformer,Stale at E3,3,117,117,0,0,,,,,1.0,528,0
+Controlled,MiniTab Transformer,Noise 1 at E2,3,177,1,132,44,0.076 ± 0.073,0.004,0.454,0.924 ± 0.073,0.062,639,0
+NLR,MLP,Noise 0.1 at E3,3,117,106,11,0,0.227 ± 0.038,0.135,0.275,0.773 ± 0.038,0.927,528,0
+NLR,MLP,Noise 1 at E3,3,117,1,115,1,0.032 ± 0.042,0.001,0.279,0.968 ± 0.042,0.04,602,0
+NLR,MLP,Noise 3 at E3,3,117,0,117,0,0.001 ± 0.001,0.0,0.004,0.999 ± 0.001,0.001,636,0
+NLR,MLP,Sign flip at E3,3,117,0,112,5,0.005 ± 0.002,0.002,0.011,0.995 ± 0.002,0.005,636,0
+NLR,MLP,Stale at E3,3,117,117,0,0,,,,,1.0,528,0
+NLR,MLP,Noise 1 at E2,3,177,1,176,0,0.031 ± 0.045,0.001,0.248,0.969 ± 0.045,0.036,628,0
+NLR,MiniTab Transformer,Noise 0.1 at E3,3,117,117,0,0,,,,,1.0,528,0
+NLR,MiniTab Transformer,Noise 1 at E3,3,119,3,115,1,0.107 ± 0.095,0.008,0.449,0.893 ± 0.095,0.128,570,0
+NLR,MiniTab Transformer,Noise 3 at E3,3,117,1,106,10,0.031 ± 0.051,0.001,0.335,0.969 ± 0.051,0.037,625,0
+NLR,MiniTab Transformer,Sign flip at E3,3,117,0,92,25,0.011 ± 0.023,0.002,0.154,0.989 ± 0.023,0.009,636,0
+NLR,MiniTab Transformer,Stale at E3,3,117,117,0,0,,,,,1.0,528,0
+NLR,MiniTab Transformer,Noise 1 at E2,3,178,16,151,11,0.091 ± 0.103,0.002,0.473,0.909 ± 0.103,0.167,605,0

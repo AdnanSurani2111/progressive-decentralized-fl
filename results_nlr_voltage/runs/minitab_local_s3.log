@@ -1,0 +1,11 @@
+<python-user-site>\site-packages\transformers\utils\generic.py:441: UserWarning: torch.utils._pytree._register_pytree_node is deprecated. Please use torch.utils._pytree.register_pytree_node instead.
+  _torch_pytree._register_pytree_node(
+
+=== local | minitab | seed 3 ===
+  Electrolyzer_1 R²=-0.1503 RMSE=7.1840
+  Electrolyzer_2 R²=0.4433 RMSE=4.9976
+  Electrolyzer_3 R²=0.2380 RMSE=5.8473
+  Electrolyzer_4 R²=-0.2201 RMSE=7.3988
+  done in 1560.2s
+
+All finished. Final table -> <repo>\results_nlr_voltage/runs/minitab_local_s3\final_results.csv

@@ -1,0 +1,10 @@
+Model,Strategy,Seed,Node,R2
+mlp,cwt,0,Electrolyzer_1,0.910776674747467
+mlp,cwt,0,Electrolyzer_2,0.910776674747467
+mlp,cwt,0,Electrolyzer_4,-2.084867972626645e+18
+mlp,cwt,1,Electrolyzer_1,0.698944091796875
+mlp,cwt,1,Electrolyzer_2,0.6956372857093811
+mlp,cwt,1,Electrolyzer_4,-1.7470327170709586e+18
+mlp,cwt,2,Electrolyzer_1,0.8736401796340942
+mlp,cwt,2,Electrolyzer_2,0.8736401796340942
+mlp,cwt,2,Electrolyzer_4,-6.75056873671911e+18

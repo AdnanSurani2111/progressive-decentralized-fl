@@ -1,0 +1,5 @@
+Strategy,Model,Seed,Node,Epochs_Run,Expected,Grad_Steps,Train_Calls,Match
+dfedavg,minitab,3,Electrolyzer_1,450,450,45450,61,True
+dfedavg,minitab,3,Electrolyzer_2,300,300,27300,60,True
+dfedavg,minitab,3,Electrolyzer_3,200,200,12200,40,True
+dfedavg,minitab,3,Electrolyzer_4,100,100,10100,20,True

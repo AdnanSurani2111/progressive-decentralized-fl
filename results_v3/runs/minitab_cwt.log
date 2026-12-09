@@ -1,0 +1,23 @@
+
+=== cwt | minitab | seed 0 ===
+  Electrolyzer_1 R²=0.9727 RMSE=0.5341
+  Electrolyzer_2 R²=0.9727 RMSE=0.5341
+  Electrolyzer_3 R²=0.9310 RMSE=0.8493
+  Electrolyzer_4 R²=0.9331 RMSE=0.8361
+  done in 163.2s
+
+=== cwt | minitab | seed 1 ===
+  Electrolyzer_1 R²=0.9763 RMSE=0.4981
+  Electrolyzer_2 R²=0.9741 RMSE=0.5202
+  Electrolyzer_3 R²=0.9677 RMSE=0.5813
+  Electrolyzer_4 R²=0.9763 RMSE=0.4981
+  done in 127.7s
+
+=== cwt | minitab | seed 2 ===
+  Electrolyzer_1 R²=0.9720 RMSE=0.5412
+  Electrolyzer_2 R²=0.9720 RMSE=0.5412
+  Electrolyzer_3 R²=0.9793 RMSE=0.4647
+  Electrolyzer_4 R²=0.9793 RMSE=0.4647
+  done in 128.1s
+
+All finished. Final table -> <repo>\results_v3/runs/minitab_cwt\final_results.csv

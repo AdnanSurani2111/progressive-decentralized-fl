@@ -1,0 +1,41 @@
+  historical_wind   2 experiments in file
+  simulated_tidal   2 experiments in file
+  solarPV           4 experiments in file
+  wind             13 experiments in file
+Pool after 10s averaging: 20 experiments, 16079 client rows, 1384 calibration-pool rows, 4599 test-pool rows
+Voltage band edges (V): [320.59 369.64 389.14 394.66 407.17]
+  WARNING: calibration pool for Electrolyzer_4 has only 47 rows
+  WARNING: test pool for Electrolyzer_3 has only 70 rows
+
+Partition = voltage
+        Client  Rows  Share_%  Train  Val  Experiments                                      Sources  V_min  V_max  H2_mean  H2_std  H2_min  H2_max
+Electrolyzer_1  8040    50.00   6424 1616           20 historical_wind/simulated_tidal/solarPV/wind 320.59 369.64     6.75    3.64    0.01   15.69
+Electrolyzer_2  3617    22.50   2887  730           20 historical_wind/simulated_tidal/solarPV/wind 369.64 389.14    15.42    1.73    3.46   22.05
+Electrolyzer_3  2413    15.01   1924  489           16         historical_wind/simulated_tidal/wind 389.15 394.66    18.46    0.71   11.97   22.86
+Electrolyzer_4  2009    12.49   1601  408           16         historical_wind/simulated_tidal/wind 394.66 407.17    19.08    1.21   11.18   25.19
+
+Calibration set: 197 rows | global test set: 445 rows (balanced per client, drawn from the held-out future block of every run)
+
+KS tests: 66/66 significant (p<0.05); median KS statistic 0.505
+Pair               E1-E2  E1-E3  E1-E4  E2-E3  E2-E4  E3-E4
+Variable                                                   
+CurrentCmd_A        0.98   1.00   1.00   0.97   1.00   0.60
+H2_Flow_kg_h        0.88   1.00   1.00   0.89   0.94   0.23
+PT264_Pressure      0.58   0.74   0.86   0.61   0.79   0.18
+PT307_Pressure      0.15   0.56   0.30   0.47   0.20   0.28
+PT312_Pressure      0.29   0.58   0.62   0.49   0.52   0.15
+PT604_Pressure      0.42   0.44   0.69   0.21   0.47   0.30
+RS209_Resistivity   0.53   0.56   0.58   0.17   0.34   0.24
+RS507_Resistivity   0.21   0.38   0.30   0.22   0.11   0.16
+TE218_Temp          0.47   0.72   0.76   0.38   0.59   0.26
+TE219_Temp          0.19   0.26   0.34   0.13   0.21   0.16
+Voltage_V           1.00   1.00   1.00   1.00   1.00   1.00
+
+Wrote <repo>\data_nlr\voltage and <repo>\results_nlr_voltage\data
+Next:  PDFL_DATASET=nrl python create_global_scaler.py
+global_scaler.pkl written (12836 training rows, features: ['Voltage_V', 'CurrentCmd_A', 'PT264_Pressure', 'PT307_Pressure', 'PT312_Pressure', 'PT604_Pressure', 'RS209_Resistivity', 'RS507_Resistivity', 'TE218_Temp', 'TE219_Temp'])
+means: [ 365.233  1606.2667    3.006    29.5824   23.0693    4.6068    5.3119
+   11.421    57.0998   57.6673] 
+stds : [2.650030e+01 8.266018e+02 1.106000e-01 5.586000e-01 2.033200e+00
+ 1.638000e-01 1.174900e+00 4.021500e+00 1.601000e+00 1.690400e+00]
+all NLR jobs finished

@@ -1,0 +1,5 @@
+<python-user-site>\site-packages\transformers\utils\generic.py:441: UserWarning: torch.utils._pytree._register_pytree_node is deprecated. Please use torch.utils._pytree.register_pytree_node instead.
+  _torch_pytree._register_pytree_node(
+pdfl_uniform 0 0.6735120217005411
+pdfl_uniform 1 0.8501882155736288
+pdfl_uniform 2 0.8791265288988749

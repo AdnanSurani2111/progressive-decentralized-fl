@@ -1,0 +1,5 @@
+Strategy,Model,Seed,Node,Epochs_Run,Expected,Grad_Steps,Train_Calls,Match
+pdfl_uniform,minitab,6,Electrolyzer_1,450,450,9450,61,True
+pdfl_uniform,minitab,6,Electrolyzer_2,300,300,5100,60,True
+pdfl_uniform,minitab,6,Electrolyzer_3,200,200,2000,40,True
+pdfl_uniform,minitab,6,Electrolyzer_4,100,100,1500,20,True

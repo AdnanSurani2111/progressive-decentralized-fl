@@ -1,0 +1,5 @@
+<python-user-site>\site-packages\transformers\utils\generic.py:441: UserWarning: torch.utils._pytree._register_pytree_node is deprecated. Please use torch.utils._pytree.register_pytree_node instead.
+  _torch_pytree._register_pytree_node(
+dfedavg 0 0.8022414644559225
+dfedavg 1 0.701400101184845
+dfedavg 2 0.725177546342214

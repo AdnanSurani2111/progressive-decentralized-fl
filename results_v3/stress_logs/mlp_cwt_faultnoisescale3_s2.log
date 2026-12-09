@@ -1,0 +1,171 @@
+<python-user-site>\site-packages\transformers\utils\generic.py:441: UserWarning: torch.utils._pytree._register_pytree_node is deprecated. Please use torch.utils._pytree.register_pytree_node instead.
+  _torch_pytree._register_pytree_node(
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\numpy\core\fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\numpy\core\fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:570: RuntimeWarning: overflow encountered in square
+  output_errors = _average((y_true - y_pred) ** 2, axis=0, weights=sample_weight)
+<python-user-site>\site-packages\numpy\core\_methods.py:118: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(arr, axis, dtype, out, keepdims, where=where)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:570: RuntimeWarning: overflow encountered in square
+  output_errors = _average((y_true - y_pred) ** 2, axis=0, weights=sample_weight)
+<python-user-site>\site-packages\numpy\core\_methods.py:118: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(arr, axis, dtype, out, keepdims, where=where)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\numpy\core\fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\numpy\core\fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\numpy\core\fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\numpy\core\fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\numpy\core\fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:570: RuntimeWarning: overflow encountered in square
+  output_errors = _average((y_true - y_pred) ** 2, axis=0, weights=sample_weight)
+<python-user-site>\site-packages\numpy\core\_methods.py:118: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(arr, axis, dtype, out, keepdims, where=where)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:570: RuntimeWarning: overflow encountered in square
+  output_errors = _average((y_true - y_pred) ** 2, axis=0, weights=sample_weight)
+<python-user-site>\site-packages\numpy\core\_methods.py:118: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(arr, axis, dtype, out, keepdims, where=where)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\numpy\core\fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\numpy\core\fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\numpy\core\fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\numpy\core\fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\numpy\core\fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:570: RuntimeWarning: overflow encountered in square
+  output_errors = _average((y_true - y_pred) ** 2, axis=0, weights=sample_weight)
+<python-user-site>\site-packages\numpy\core\_methods.py:118: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(arr, axis, dtype, out, keepdims, where=where)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:570: RuntimeWarning: overflow encountered in square
+  output_errors = _average((y_true - y_pred) ** 2, axis=0, weights=sample_weight)
+<python-user-site>\site-packages\numpy\core\_methods.py:118: RuntimeWarning: overflow encountered in reduce
+  ret = umr_sum(arr, axis, dtype, out, keepdims, where=where)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\numpy\core\fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\numpy\core\fromnumeric.py:88: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:570: RuntimeWarning: overflow encountered in square
+  output_errors = _average((y_true - y_pred) ** 2, axis=0, weights=sample_weight)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:570: RuntimeWarning: overflow encountered in square
+  output_errors = _average((y_true - y_pred) ** 2, axis=0, weights=sample_weight)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:570: RuntimeWarning: overflow encountered in square
+  output_errors = _average((y_true - y_pred) ** 2, axis=0, weights=sample_weight)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:570: RuntimeWarning: overflow encountered in square
+  output_errors = _average((y_true - y_pred) ** 2, axis=0, weights=sample_weight)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:570: RuntimeWarning: overflow encountered in square
+  output_errors = _average((y_true - y_pred) ** 2, axis=0, weights=sample_weight)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:570: RuntimeWarning: overflow encountered in square
+  output_errors = _average((y_true - y_pred) ** 2, axis=0, weights=sample_weight)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:570: RuntimeWarning: overflow encountered in square
+  output_errors = _average((y_true - y_pred) ** 2, axis=0, weights=sample_weight)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:570: RuntimeWarning: overflow encountered in square
+  output_errors = _average((y_true - y_pred) ** 2, axis=0, weights=sample_weight)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:570: RuntimeWarning: overflow encountered in square
+  output_errors = _average((y_true - y_pred) ** 2, axis=0, weights=sample_weight)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:570: RuntimeWarning: overflow encountered in square
+  output_errors = _average((y_true - y_pred) ** 2, axis=0, weights=sample_weight)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:570: RuntimeWarning: overflow encountered in square
+  output_errors = _average((y_true - y_pred) ** 2, axis=0, weights=sample_weight)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:570: RuntimeWarning: overflow encountered in square
+  output_errors = _average((y_true - y_pred) ** 2, axis=0, weights=sample_weight)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+<python-user-site>\site-packages\sklearn\metrics\_regression.py:1275: RuntimeWarning: overflow encountered in square
+  numerator = xp.sum(weight * (y_true - y_pred) ** 2, axis=0)
+cwt noise3_E3 2 -1.2852613925933838

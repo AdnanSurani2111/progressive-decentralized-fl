@@ -1,0 +1,11 @@
+<python-user-site>\site-packages\transformers\utils\generic.py:441: UserWarning: torch.utils._pytree._register_pytree_node is deprecated. Please use torch.utils._pytree.register_pytree_node instead.
+  _torch_pytree._register_pytree_node(
+
+=== local | mlp | seed 2 ===
+  Electrolyzer_1 R²=0.7724 RMSE=3.1361
+  Electrolyzer_2 R²=0.9665 RMSE=1.2030
+  Electrolyzer_3 R²=0.9379 RMSE=1.6378
+  Electrolyzer_4 R²=0.9538 RMSE=1.4135
+  done in 174.0s
+
+All finished. Final table -> <repo>\results_nlr_forecast_day/runs/mlp_local_s2\final_results.csv

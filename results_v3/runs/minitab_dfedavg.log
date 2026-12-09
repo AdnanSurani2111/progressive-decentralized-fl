@@ -1,0 +1,23 @@
+
+=== dfedavg | minitab | seed 0 ===
+  Electrolyzer_1 R²=0.8749 RMSE=1.1436
+  Electrolyzer_2 R²=0.7910 RMSE=1.4783
+  Electrolyzer_3 R²=0.8814 RMSE=1.1134
+  Electrolyzer_4 R²=0.9175 RMSE=0.9286
+  done in 163.3s
+
+=== dfedavg | minitab | seed 1 ===
+  Electrolyzer_1 R²=0.9420 RMSE=0.7790
+  Electrolyzer_2 R²=0.9205 RMSE=0.9118
+  Electrolyzer_3 R²=0.9502 RMSE=0.7214
+  Electrolyzer_4 R²=0.9517 RMSE=0.7107
+  done in 127.8s
+
+=== dfedavg | minitab | seed 2 ===
+  Electrolyzer_1 R²=0.9447 RMSE=0.7604
+  Electrolyzer_2 R²=0.9341 RMSE=0.8299
+  Electrolyzer_3 R²=0.9509 RMSE=0.7164
+  Electrolyzer_4 R²=0.9486 RMSE=0.7330
+  done in 127.9s
+
+All finished. Final table -> <repo>\results_v3/runs/minitab_dfedavg\final_results.csv

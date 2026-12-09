@@ -1,0 +1,9 @@
+Model,Node,MAE,P95,RMSE_lo,RMSE_hi,Bias
+minitab,Electrolyzer_1,0.646,1.934,0.592,0.955,-0.071
+minitab,Electrolyzer_2,0.646,1.934,0.592,0.955,-0.071
+minitab,Electrolyzer_3,0.646,1.846,0.574,0.954,-0.013
+minitab,Electrolyzer_4,0.663,1.825,0.588,0.961,0.105
+mlp,Electrolyzer_1,0.807,2.197,0.781,1.119,-0.262
+mlp,Electrolyzer_2,0.786,2.218,0.684,1.12,-0.303
+mlp,Electrolyzer_3,0.808,2.189,0.848,1.11,-0.204
+mlp,Electrolyzer_4,0.92,2.241,1.229,1.142,0.089

@@ -1,0 +1,11 @@
+<python-user-site>\site-packages\transformers\utils\generic.py:441: UserWarning: torch.utils._pytree._register_pytree_node is deprecated. Please use torch.utils._pytree.register_pytree_node instead.
+  _torch_pytree._register_pytree_node(
+
+=== dfedprox | minitab | seed 7 ===
+  Electrolyzer_1 R²=0.9776 RMSE=1.0026
+  Electrolyzer_2 R²=0.9744 RMSE=1.0712
+  Electrolyzer_3 R²=0.9756 RMSE=1.0453
+  Electrolyzer_4 R²=0.9752 RMSE=1.0549
+  done in 2133.0s
+
+All finished. Final table -> <repo>\results_nlr_voltage/runs/minitab_dfedprox_s7\final_results.csv

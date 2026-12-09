@@ -1,0 +1,23 @@
+
+=== dfedprox | mlp | seed 0 ===
+  Electrolyzer_1 R²=0.9576 RMSE=0.6657
+  Electrolyzer_2 R²=0.9470 RMSE=0.7442
+  Electrolyzer_3 R²=0.9564 RMSE=0.6754
+  Electrolyzer_4 R²=0.9563 RMSE=0.6760
+  done in 45.2s
+
+=== dfedprox | mlp | seed 1 ===
+  Electrolyzer_1 R²=0.8581 RMSE=1.2180
+  Electrolyzer_2 R²=0.8348 RMSE=1.3143
+  Electrolyzer_3 R²=0.8468 RMSE=1.2655
+  Electrolyzer_4 R²=0.8583 RMSE=1.2170
+  done in 42.7s
+
+=== dfedprox | mlp | seed 2 ===
+  Electrolyzer_1 R²=0.9329 RMSE=0.8379
+  Electrolyzer_2 R²=0.9150 RMSE=0.9430
+  Electrolyzer_3 R²=0.9304 RMSE=0.8528
+  Electrolyzer_4 R²=0.9329 RMSE=0.8374
+  done in 39.4s
+
+All finished. Final table -> <repo>\results_v3/runs/mlp_dfedprox\final_results.csv

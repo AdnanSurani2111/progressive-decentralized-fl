@@ -1,0 +1,31 @@
+cwt 0 -1663788373.0239325
+Traceback (most recent call last):
+  File "<repo>\stress_v3.py", line 27, in <module>
+    out = ARMS[a.strategy](a.model, s)
+  File "<repo>\stress_v3.py", line 16, in <lambda>
+    "cwt": lambda m, s: run_pdfl(m, s, corrupt_node=BAD, handoff="copy", tag="cwt"),
+  File "<repo>\pdfl\strategies.py", line 163, in run_pdfl
+    n.train_local(config.EPOCHS_PER_ROUND,
+  File "<repo>\pdfl\node.py", line 206, in train_local
+    self.update_best_cal()
+  File "<repo>\pdfl\node.py", line 296, in update_best_cal
+    r2 = self._cal_r2()
+  File "<python-user-site>\site-packages\torch\utils\_contextlib.py", line 115, in decorate_context
+    return func(*args, **kwargs)
+  File "<repo>\pdfl\node.py", line 291, in _cal_r2
+    return float(r2_score(self.y_gval, preds))
+  File "<python-user-site>\site-packages\sklearn\utils\_param_validation.py", line 216, in wrapper
+    return func(*args, **kwargs)
+  File "<python-user-site>\site-packages\sklearn\metrics\_regression.py", line 1257, in r2_score
+    _check_reg_targets_with_floating_dtype(
+  File "<python-user-site>\site-packages\sklearn\metrics\_regression.py", line 198, in _check_reg_targets_with_floating_dtype
+    y_type, y_true, y_pred, multioutput = _check_reg_targets(
+  File "<python-user-site>\site-packages\sklearn\metrics\_regression.py", line 106, in _check_reg_targets
+    y_pred = check_array(y_pred, ensure_2d=False, dtype=dtype)
+  File "<python-user-site>\site-packages\sklearn\utils\validation.py", line 1107, in check_array
+    _assert_all_finite(
+  File "<python-user-site>\site-packages\sklearn\utils\validation.py", line 120, in _assert_all_finite
+    _assert_all_finite_element_wise(
+  File "<python-user-site>\site-packages\sklearn\utils\validation.py", line 169, in _assert_all_finite_element_wise
+    raise ValueError(msg_err)
+ValueError: Input contains NaN.

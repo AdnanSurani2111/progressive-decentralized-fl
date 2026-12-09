@@ -1,0 +1,23 @@
+
+=== dfedprox | minitab | seed 0 ===
+  Electrolyzer_1 R²=0.8801 RMSE=1.1197
+  Electrolyzer_2 R²=0.7964 RMSE=1.4589
+  Electrolyzer_3 R²=0.8858 RMSE=1.0926
+  Electrolyzer_4 R²=0.9243 RMSE=0.8896
+  done in 181.8s
+
+=== dfedprox | minitab | seed 1 ===
+  Electrolyzer_1 R²=0.9394 RMSE=0.7959
+  Electrolyzer_2 R²=0.9202 RMSE=0.9134
+  Electrolyzer_3 R²=0.9493 RMSE=0.7279
+  Electrolyzer_4 R²=0.9508 RMSE=0.7169
+  done in 145.4s
+
+=== dfedprox | minitab | seed 2 ===
+  Electrolyzer_1 R²=0.9435 RMSE=0.7685
+  Electrolyzer_2 R²=0.9343 RMSE=0.8287
+  Electrolyzer_3 R²=0.9466 RMSE=0.7469
+  Electrolyzer_4 R²=0.9472 RMSE=0.7432
+  done in 136.6s
+
+All finished. Final table -> <repo>\results_v3/runs/minitab_dfedprox\final_results.csv

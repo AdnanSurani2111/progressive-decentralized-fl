@@ -1,0 +1,23 @@
+
+=== cwt | mlp | seed 0 ===
+  Electrolyzer_1 R²=0.9581 RMSE=0.6619
+  Electrolyzer_2 R²=0.9533 RMSE=0.6985
+  Electrolyzer_3 R²=0.9609 RMSE=0.6392
+  Electrolyzer_4 R²=0.9609 RMSE=0.6392
+  done in 34.9s
+
+=== cwt | mlp | seed 1 ===
+  Electrolyzer_1 R²=0.9483 RMSE=0.7354
+  Electrolyzer_2 R²=0.9575 RMSE=0.6668
+  Electrolyzer_3 R²=0.9601 RMSE=0.6461
+  Electrolyzer_4 R²=0.9601 RMSE=0.6461
+  done in 32.4s
+
+=== cwt | mlp | seed 2 ===
+  Electrolyzer_1 R²=0.9558 RMSE=0.6795
+  Electrolyzer_2 R²=0.9599 RMSE=0.6475
+  Electrolyzer_3 R²=0.9656 RMSE=0.5994
+  Electrolyzer_4 R²=0.9656 RMSE=0.5994
+  done in 32.8s
+
+All finished. Final table -> <repo>\results_v3/runs/mlp_cwt\final_results.csv

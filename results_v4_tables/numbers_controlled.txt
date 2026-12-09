@@ -1,0 +1,208 @@
+NODE-AVERAGED
+                           R2             MAE  ...    RMSE  End_R2        
+                        mean     std    mean  ...     std    mean     std
+Model   Strategy                              ...                        
+minitab central       0.9854  0.0070  0.2306  ...  0.0881  0.9854  0.0070
+        cwt           0.9679  0.0096  0.3700  ...  0.0820  0.9486  0.0131
+        cwt_robust    0.8833  0.0722  0.5932  ...  0.3290  0.6761  0.1319
+        dfedavg       0.8945  0.0497  0.5914  ...  0.2374  0.8816  0.0545
+        dfedprox      0.8964  0.0479  0.5847  ...  0.2278  0.8827  0.0545
+        local         0.2454  0.2437  1.7438  ...  0.4128  0.2454  0.2437
+        pdfl          0.9706  0.0053  0.3577  ...  0.0506  0.9530  0.0150
+        pdfl_uniform  0.9693  0.0069  0.3603  ...  0.0660  0.9536  0.0099
+mlp     central       0.9892  0.0024  0.2444  ...  0.0370  0.9892  0.0024
+        cwt           0.9475  0.0142  0.4763  ...  0.0942  0.9357  0.0182
+        cwt_robust    0.9162  0.0345  0.6193  ...  0.1944  0.8209  0.0710
+        dfedavg       0.9030  0.0307  0.6610  ...  0.1644  0.9035  0.0310
+        dfedprox      0.9017  0.0441  0.6659  ...  0.2302  0.9021  0.0460
+        local         0.4229  0.1683  1.4010  ...  0.2222  0.4229  0.1683
+        pdfl          0.9513  0.0140  0.4597  ...  0.1003  0.9363  0.0201
+        pdfl_uniform  0.9502  0.0147  0.4621  ...  0.1055  0.9344  0.0208
+
+[16 rows x 8 columns]
+
+PER NODE
+                               R2                 ...           RMSE               
+Node                 Centralized Electrolyzer_1  ... Electrolyzer_3 Electrolyzer_4
+Model   Strategy                                 ...                              
+minitab central            0.985            NaN  ...            NaN            NaN
+        cwt                  NaN          0.970  ...          0.591          0.573
+        cwt_robust           NaN          0.881  ...          1.143          0.919
+        dfedavg              NaN          0.893  ...          0.950          0.839
+        dfedprox             NaN          0.895  ...          0.954          0.826
+        local                NaN         -0.016  ...          2.233          3.133
+        pdfl                 NaN          0.972  ...          0.559          0.567
+        pdfl_uniform         NaN          0.970  ...          0.564          0.558
+mlp     central            0.989            NaN  ...            NaN            NaN
+        cwt                  NaN          0.946  ...          0.724          0.709
+        cwt_robust           NaN          0.920  ...          0.865          0.909
+        dfedavg              NaN          0.909  ...          0.996          0.958
+        dfedprox             NaN          0.906  ...          0.971          0.941
+        local                NaN         -0.476  ...          1.640          2.018
+        pdfl                 NaN          0.951  ...          0.705          0.704
+        pdfl_uniform         NaN          0.950  ...          0.714          0.715
+
+[16 rows x 10 columns]
+
+PHASEWISE R2
+ Strategy                       pdfl  pdfl_uniform  ...  dfedavg  dfedprox
+Model   Phase Node                                 ...                   
+minitab 1     Electrolyzer_1  0.211         0.211  ...    0.211     0.211
+        2     Electrolyzer_1  0.472         0.476  ...    0.453     0.458
+              Electrolyzer_2  0.458         0.462  ...    0.453     0.458
+        3     Electrolyzer_1  0.809         0.807  ...    0.627     0.633
+              Electrolyzer_2  0.710         0.716  ...    0.627     0.633
+              Electrolyzer_3  0.806         0.809  ...    0.627     0.633
+        4     Electrolyzer_1  0.972         0.969  ...    0.893     0.895
+              Electrolyzer_2  0.957         0.954  ...    0.846     0.850
+              Electrolyzer_3  0.966         0.965  ...    0.903     0.903
+              Electrolyzer_4  0.961         0.963  ...    0.922     0.924
+mlp     1     Electrolyzer_1  0.320         0.320  ...    0.320     0.320
+        2     Electrolyzer_1  0.717         0.713  ...    0.646     0.651
+              Electrolyzer_2  0.734         0.733  ...    0.646     0.651
+        3     Electrolyzer_1  0.870         0.873  ...    0.786     0.780
+              Electrolyzer_2  0.879         0.882  ...    0.786     0.780
+              Electrolyzer_3  0.914         0.916  ...    0.786     0.780
+        4     Electrolyzer_1  0.935         0.934  ...    0.909     0.906
+              Electrolyzer_2  0.939         0.937  ...    0.892     0.889
+              Electrolyzer_3  0.951         0.949  ...    0.903     0.907
+              Electrolyzer_4  0.944         0.941  ...    0.910     0.909
+
+[20 rows x 6 columns]
+
+BYTES
+                            First  Sustained Reached  Total
+Model   Tau  Strategy                                     
+minitab 0.80 cwt            8.62       8.84     8/8  18.50
+             cwt_robust     8.15       7.91     5/8  18.50
+             dfedavg       16.70      17.22     8/8  32.89
+             dfedprox      17.04      17.35     8/8  32.89
+             pdfl           8.65       9.37     8/8  20.35
+             pdfl_uniform   8.96       9.78     8/8  20.35
+        0.85 cwt            9.44       9.60     8/8  18.50
+             cwt_robust     9.51       8.76     4/8  18.50
+             dfedavg       21.35      21.12     7/8  32.89
+             dfedprox      20.53      20.53     7/8  32.89
+             pdfl          10.05      10.16     8/8  20.35
+             pdfl_uniform  10.16      10.39     8/8  20.35
+        0.90 cwt           10.60      11.86     8/8  18.50
+             cwt_robust     9.29      10.52     3/8  18.50
+             dfedavg       23.19      22.20     4/8  32.89
+             dfedprox      23.35      22.41     4/8  32.89
+             pdfl          12.17      12.17     8/8  20.35
+             pdfl_uniform  12.12      12.12     8/8  20.35
+        0.95 cwt           15.95      15.62     3/8  18.50
+             cwt_robust    13.98        NaN     0/8  18.50
+             dfedavg         NaN        NaN     0/8  32.89
+             dfedprox        NaN        NaN     0/8  32.89
+             pdfl          16.57      18.71     1/8  20.35
+             pdfl_uniform  15.66      17.68     2/8  20.35
+mlp     0.80 cwt            0.79       0.79     8/8   3.27
+             cwt_robust     0.79       0.79     8/8   3.27
+             dfedavg        2.22       2.22     8/8   5.82
+             dfedprox       2.58       2.58     8/8   5.82
+             pdfl           0.87       0.87     8/8   3.60
+             pdfl_uniform   0.87       0.87     8/8   3.60
+        0.85 cwt            1.12       1.23     8/8   3.27
+             cwt_robust     0.97       0.97     6/8   3.27
+             dfedavg        2.82       2.82     7/8   5.82
+             dfedprox       1.82       1.82     5/8   5.82
+             pdfl           1.19       1.22     8/8   3.60
+             pdfl_uniform   1.19       1.22     8/8   3.60
+        0.90 cwt            1.69       1.51     7/8   3.27
+             cwt_robust     1.24       1.06     4/8   3.27
+             dfedavg        2.87       2.87     4/8   5.82
+             dfedprox       3.23       2.62     4/8   5.82
+             pdfl           1.72       1.77     7/8   3.60
+             pdfl_uniform   1.70       1.76     7/8   3.60
+        0.95 cwt             NaN        NaN     0/8   3.27
+             cwt_robust      NaN        NaN     0/8   3.27
+             dfedavg        5.82        NaN     0/8   5.82
+             dfedprox       3.78       3.78     1/8   5.82
+             pdfl           2.15       2.15     1/8   3.60
+             pdfl_uniform   2.15       2.15     1/8   3.60
+
+FUSION
+      Model      Strategy  adopt  fusion  cycle_avg  init  Reject  Alpha_min  Alpha_max        Fallback_phase                                                     Fallback_nodes  reject
+0  minitab          pdfl   1303     105         72    24      72   0.214371   0.448728  {3: 88, 2: 10, 4: 7}   {'Electrolyzer_3': 90, 'Electrolyzer_2': 8, 'Electrolyzer_1': 7}     NaN
+1  minitab  pdfl_uniform   1303      79         72    24      98   0.500000   0.500000   {3: 64, 2: 8, 4: 7}   {'Electrolyzer_3': 66, 'Electrolyzer_1': 7, 'Electrolyzer_2': 6}    26.0
+2      mlp          pdfl   1361      45         72    24      74   0.348460   0.479258        {2: 30, 3: 15}  {'Electrolyzer_2': 30, 'Electrolyzer_3': 13, 'Electrolyzer_1': 2}     2.0
+3      mlp  pdfl_uniform   1365      34         72    24      81   0.500000   0.500000        {2: 22, 3: 12}  {'Electrolyzer_2': 22, 'Electrolyzer_3': 10, 'Electrolyzer_1': 2}     9.0
+
+FORGETTING
+                            F             Sev             Med        
+                        mean     std    mean     std    mean     std
+Model   Strategy                                                    
+minitab cwt           0.0149  0.0145  0.3012  0.0380  0.0145  0.0034
+        cwt_robust    0.0580  0.0639  0.2644  0.0422  0.0140  0.0036
+        dfedavg       0.0758  0.0278  0.4185  0.0443  0.0311  0.0092
+        dfedprox      0.0744  0.0262  0.4093  0.0361  0.0292  0.0078
+        pdfl          0.0405  0.0317  0.2690  0.0384  0.0107  0.0028
+        pdfl_uniform  0.0438  0.0359  0.2634  0.0358  0.0107  0.0030
+mlp     cwt           0.0106  0.0159  0.2324  0.0814  0.0157  0.0060
+        cwt_robust   -0.0377  0.0382  0.1782  0.0571  0.0103  0.0032
+        dfedavg       0.0553  0.0311  0.3736  0.1434  0.0383  0.0145
+        dfedprox      0.0464  0.0374  0.3312  0.1549  0.0323  0.0152
+        pdfl          0.0274  0.0221  0.2234  0.0883  0.0169  0.0074
+        pdfl_uniform  0.0260  0.0238  0.2229  0.0894  0.0164  0.0066
+
+OWN-REGION GAIN
+ Model    Strategy    
+minitab  cwt             0.0796
+         cwt_robust      0.0320
+         dfedavg         0.0845
+         dfedprox        0.0817
+         pdfl            0.0618
+         pdfl_uniform    0.0643
+mlp      cwt             0.0637
+         cwt_robust      0.0320
+         dfedavg         0.0762
+         dfedprox        0.0728
+         pdfl            0.0628
+         pdfl_uniform    0.0632
+Name: Gain, dtype: float64
+Region                           Electrolyzer_1  ...  Electrolyzer_4
+Model   Strategy Node                            ...                
+minitab dfedavg  Electrolyzer_1             NaN  ...           0.103
+                 Electrolyzer_2           0.026  ...           0.541
+                 Electrolyzer_3           0.012  ...          -0.494
+                 Electrolyzer_4           0.100  ...             NaN
+        pdfl     Electrolyzer_1             NaN  ...           0.039
+                 Electrolyzer_2           0.013  ...           0.559
+                 Electrolyzer_3           0.011  ...          -0.465
+                 Electrolyzer_4           0.051  ...             NaN
+mlp     dfedavg  Electrolyzer_1             NaN  ...           0.553
+                 Electrolyzer_2           0.046  ...          -0.003
+                 Electrolyzer_3           0.038  ...          -0.439
+                 Electrolyzer_4           0.080  ...             NaN
+        pdfl     Electrolyzer_1             NaN  ...           0.517
+                 Electrolyzer_2           0.028  ...          -0.105
+                 Electrolyzer_3           0.005  ...          -0.395
+                 Electrolyzer_4           0.054  ...             NaN
+
+[16 rows x 4 columns]
+
+PRED ERR
+                           MAE    P95  RMSE_lo  RMSE_hi   Bias
+Model   Node                                                 
+minitab Electrolyzer_1  0.320  0.889    0.433    0.514 -0.074
+        Electrolyzer_2  0.320  0.889    0.433    0.514 -0.074
+        Electrolyzer_3  0.353  1.069    0.494    0.536 -0.009
+        Electrolyzer_4  0.348  1.046    0.489    0.531  0.012
+mlp     Electrolyzer_1  0.400  1.287    0.474    0.665  0.012
+        Electrolyzer_2  0.400  1.314    0.545    0.650  0.046
+        Electrolyzer_3  0.391  1.314    0.531    0.642  0.022
+        Electrolyzer_4  0.391  1.314    0.531    0.642  0.022
+
+STRESS
+      Model      Strategy          mean           std        median              Method  Collapsed_seeds
+0  minitab           cwt -1.122996e+09  1.945086e+09 -1.488000e+00  Vanilla Sequential                3
+1  minitab       dfedavg  5.120000e-01  1.050000e-01  5.730000e-01            D-FedAvg                0
+2  minitab      dfedprox  5.040000e-01  1.130000e-01  5.570000e-01           D-FedProx                0
+3  minitab          pdfl  7.920000e-01  4.100000e-02  7.720000e-01                PDFL                0
+4  minitab  pdfl_uniform  7.800000e-01  3.200000e-02  7.800000e-01        PDFL-Uniform                0
+5      mlp           cwt -1.175830e+18  9.321249e+17 -6.949560e+17  Vanilla Sequential                3
+6      mlp       dfedavg -4.057000e+00  1.500000e+00 -4.499000e+00            D-FedAvg                3
+7      mlp      dfedprox -4.388000e+00  1.433000e+00 -3.908000e+00           D-FedProx                3
+8      mlp          pdfl  7.860000e-01  7.600000e-02  7.950000e-01                PDFL                0
+9      mlp  pdfl_uniform  7.430000e-01  3.300000e-02  7.610000e-01        PDFL-Uniform                0

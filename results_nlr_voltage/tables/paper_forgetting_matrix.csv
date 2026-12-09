@@ -1,0 +1,17 @@
+Model,Strategy,Node,Electrolyzer_1,Electrolyzer_2,Electrolyzer_3,Electrolyzer_4
+minitab,dfedavg,Electrolyzer_1,,0.056,2.903,5.177
+minitab,dfedavg,Electrolyzer_2,0.002,,-2.526,-2.371
+minitab,dfedavg,Electrolyzer_3,0.024,0.15,,-0.663
+minitab,dfedavg,Electrolyzer_4,0.246,0.499,0.142,
+minitab,pdfl,Electrolyzer_1,,-0.087,0.22,0.918
+minitab,pdfl,Electrolyzer_2,0.004,,-1.869,-1.93
+minitab,pdfl,Electrolyzer_3,0.018,0.137,,-0.602
+minitab,pdfl,Electrolyzer_4,0.028,0.051,-0.02,
+mlp,dfedavg,Electrolyzer_1,,0.076,0.961,0.781
+mlp,dfedavg,Electrolyzer_2,0.018,,-0.285,-0.208
+mlp,dfedavg,Electrolyzer_3,0.225,0.161,,-0.091
+mlp,dfedavg,Electrolyzer_4,0.261,0.302,-0.146,
+mlp,pdfl,Electrolyzer_1,,0.093,2.147,1.962
+mlp,pdfl,Electrolyzer_2,0.014,,-1.393,-1.177
+mlp,pdfl,Electrolyzer_3,0.082,0.074,,-0.359
+mlp,pdfl,Electrolyzer_4,0.082,0.109,0.008,

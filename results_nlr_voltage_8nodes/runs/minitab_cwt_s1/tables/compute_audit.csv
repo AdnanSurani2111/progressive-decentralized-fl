@@ -1,0 +1,9 @@
+Strategy,Model,Seed,Node,Epochs_Run,Expected,Grad_Steps,Train_Calls,Match
+cwt,minitab,1,Electrolyzer_1,850,850,51850,141,True
+cwt,minitab,1,Electrolyzer_2,700,700,56700,140,True
+cwt,minitab,1,Electrolyzer_3,600,600,30000,120,True
+cwt,minitab,1,Electrolyzer_4,500,500,40000,100,True
+cwt,minitab,1,Electrolyzer_5,400,400,24000,80,True
+cwt,minitab,1,Electrolyzer_6,300,300,18000,60,True
+cwt,minitab,1,Electrolyzer_7,200,200,10400,40,True
+cwt,minitab,1,Electrolyzer_8,100,100,4800,20,True

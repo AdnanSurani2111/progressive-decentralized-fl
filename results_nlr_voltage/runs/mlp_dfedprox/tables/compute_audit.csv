@@ -1,0 +1,13 @@
+Strategy,Model,Seed,Node,Epochs_Run,Expected,Grad_Steps,Train_Calls,Match
+dfedprox,mlp,0,Electrolyzer_1,450,450,45450,61,True
+dfedprox,mlp,0,Electrolyzer_2,300,300,27300,60,True
+dfedprox,mlp,0,Electrolyzer_3,200,200,12200,40,True
+dfedprox,mlp,0,Electrolyzer_4,100,100,10100,20,True
+dfedprox,mlp,1,Electrolyzer_1,450,450,45450,61,True
+dfedprox,mlp,1,Electrolyzer_2,300,300,27300,60,True
+dfedprox,mlp,1,Electrolyzer_3,200,200,12200,40,True
+dfedprox,mlp,1,Electrolyzer_4,100,100,10100,20,True
+dfedprox,mlp,2,Electrolyzer_1,450,450,45450,61,True
+dfedprox,mlp,2,Electrolyzer_2,300,300,27300,60,True
+dfedprox,mlp,2,Electrolyzer_3,200,200,12200,40,True
+dfedprox,mlp,2,Electrolyzer_4,100,100,10100,20,True
