@@ -1,0 +1,52 @@
+% ablation
+PDFL, all components & 0.975 & 0.946 & 0.962 & 0.964 & 0.982 & 0.980 & 0.973 & 0.975 \\
+No verification (copy every model) & 0.972 & $-$1.491 & 0.962 & div. & 0.981 & div. & 0.972 & div. \\
+Fixed blend $\alpha = 0.5$, no check & 0.948 & 0.524 & 0.932 & 0.638 & 0.980 & 0.856 & 0.968 & 0.936 \\
+Uniform fallback weight $\alpha = 0.5$ & 0.972 & 0.928 & 0.962 & 0.960 & 0.982 & 0.977 & 0.973 & 0.977 \\
+No fallback (zero weight on failure) & 0.969 & 0.932 & 0.962 & 0.960 & 0.982 & 0.981 & 0.973 & 0.977 \\
+Blend kept without a check & 0.975 & 0.955 & 0.962 & 0.964 & 0.982 & 0.980 & 0.973 & 0.977 \\
+No bypass & 0.975 & 0.815 & 0.962 & 0.795 & 0.982 & 0.927 & 0.973 & 0.946 \\
+No cycle average & 0.973 & 0.946 & 0.959 & 0.964 & 0.982 & 0.980 & 0.973 & 0.975 \\
+Newcomer trained from scratch & 0.971 & 0.944 & 0.963 & 0.967 & 0.981 & 0.980 & 0.975 & 0.975 \\
+% sensitivity
+\multicolumn{9}{@{}l}{\emph{Calibration set $C$}} \\
+\quad 200 records (197 on NLR), all bands$^{*}$ & 0.975 & 0.946 & 0.962 & 0.964 & 0.982 & 0.980 & 0.973 & 0.975 \\
+\quad 100 records, all bands & 0.969 & 0.936 & 0.961 & 0.961 & 0.982 & 0.977 & 0.973 & 0.978 \\
+\quad 50 records, all bands & 0.960 & 0.930 & 0.962 & 0.961 & 0.980 & 0.977 & 0.971 & 0.973 \\
+\quad 25 records, all bands & 0.947 & 0.925 & 0.950 & 0.934 & 0.980 & 0.978 & 0.969 & 0.977 \\
+\quad 50 records, band of $E_1$ only & 0.825 & 0.672 & 0.888 & 0.883 & 0.760 & 0.739 & 0.964 & 0.963 \\
+\quad own validation split instead of $C$ & 0.789 & 0.552 & 0.888 & 0.827 & 0.950 & 0.867 & 0.900 & 0.952 \\
+\multicolumn{9}{@{}l}{\emph{Tolerance $\varepsilon$}} \\
+\quad 0.02 & 0.961 & 0.937 & 0.954 & 0.945 & 0.982 & 0.981 & 0.971 & 0.976 \\
+\quad 0.05 & 0.964 & 0.930 & 0.963 & 0.958 & 0.982 & 0.978 & 0.973 & 0.977 \\
+\quad 0.10$^{*}$ & 0.975 & 0.946 & 0.962 & 0.964 & 0.982 & 0.980 & 0.973 & 0.975 \\
+\quad 0.20 & 0.972 & 0.946 & 0.962 & 0.964 & 0.982 & 0.980 & 0.972 & 0.977 \\
+\multicolumn{9}{@{}l}{\emph{Bypass threshold $K$}} \\
+\quad 1 & -- & 0.950 & -- & 0.960 & -- & 0.981 & -- & 0.975 \\
+\quad 3$^{*}$ & -- & 0.946 & -- & 0.964 & -- & 0.980 & -- & 0.975 \\
+\quad 5 & -- & 0.937 & -- & 0.964 & -- & 0.979 & -- & 0.977 \\
+% order
+\multicolumn{9}{@{}l}{\emph{Order $E_1, E_2, E_3, E_4$ (default, faulty $E_3$ joins third)}} \\
+\quad PDFL & 0.975 & 0.946 & 0.962 & 0.964 & 0.982 & 0.980 & 0.973 & 0.975 \\
+\quad PDFL, newcomer from scratch & 0.971 & -- & 0.963 & -- & 0.981 & -- & 0.975 & -- \\
+\quad Vanilla Sequential & 0.967 & $-$1.456 & 0.959 & div. & 0.980 & div. & 0.973 & div. \\
+\quad Robust Sequential & -- & 0.534 & -- & 0.672 & -- & 0.633 & -- & 0.899 \\
+\quad D-FedAvg & 0.917 & 0.573 & 0.916 & $-$4.499 & 0.977 & 0.725 & 0.962 & 0.839 \\
+\multicolumn{9}{@{}l}{\emph{Order $E_4, E_3, E_2, E_1$ (faulty $E_3$ joins second)}} \\
+\quad PDFL & 0.967 & 0.895 & 0.934 & 0.878 & 0.979 & 0.964 & 0.958 & 0.968 \\
+\quad PDFL, newcomer from scratch & 0.968 & -- & 0.953 & -- & 0.979 & -- & 0.970 & -- \\
+\quad Vanilla Sequential & 0.955 & $-$3.633 & 0.918 & $-$3.559 & 0.979 & $-$2.919 & 0.968 & $-$2.658 \\
+\quad Robust Sequential & -- & 0.528 & -- & 0.518 & -- & 0.393 & -- & 0.702 \\
+\quad D-FedAvg & 0.924 & div. & 0.894 & div. & 0.948 & 0.007 & 0.961 & div. \\
+\multicolumn{9}{@{}l}{\emph{Order $E_2, E_4, E_1, E_3$ (faulty $E_3$ joins last)}} \\
+\quad PDFL & 0.977 & 0.962 & 0.951 & 0.949 & 0.981 & 0.981 & 0.977 & 0.979 \\
+\quad PDFL, newcomer from scratch & 0.977 & -- & 0.951 & -- & 0.982 & -- & 0.976 & -- \\
+\quad Vanilla Sequential & 0.975 & 0.951 & 0.955 & 0.948 & 0.981 & 0.981 & 0.976 & 0.976 \\
+\quad Robust Sequential & -- & 0.658 & -- & 0.866 & -- & 0.355 & -- & 0.845 \\
+\quad D-FedAvg & 0.959 & 0.943 & 0.934 & 0.926 & 0.974 & 0.975 & 0.958 & 0.957 \\
+\multicolumn{9}{@{}l}{\emph{Order $E_3, E_1, E_4, E_2$ (faulty $E_3$ starts the ring)}} \\
+\quad PDFL & 0.971 & 0.932 & 0.965 & 0.934 & 0.979 & 0.974 & 0.962 & 0.968 \\
+\quad PDFL, newcomer from scratch & 0.973 & -- & 0.962 & -- & 0.980 & -- & 0.973 & -- \\
+\quad Vanilla Sequential & 0.969 & $-$3.604 & 0.957 & $-$3.754 & 0.980 & $-$2.722 & 0.962 & $-$2.635 \\
+\quad Robust Sequential & -- & 0.529 & -- & 0.538 & -- & 0.669 & -- & 0.840 \\
+\quad D-FedAvg & 0.962 & div. & 0.935 & div. & 0.972 & 0.064 & 0.951 & div. \\

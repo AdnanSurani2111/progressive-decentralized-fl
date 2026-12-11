@@ -48,17 +48,20 @@ PDFL/
 ├── results_nlr_voltage_8nodes/   NLR estimation (8-node ring)
 ├── results_nlr_forecast_day/     NLR day-ahead forecasting
 ├── results_nlr_forecast_week/    NLR week-ahead forecasting
+├── results_v5/                   component ablation, joining order and sensitivity runs (both datasets)
 ├── results_v4_tables/            all summary tables used in the article (CSV, XLSX)
 │
-├── paper_figures/                figure scripts; figs/ = result figures, kbs/ = schematic figures
+├── paper_figures/                figure scripts; figs/ = result figures, kbs/ = figures of the article
 │
 ├── prepare_data.sh               build every node split and scaler from the data folders
 ├── hpo.py                        Phase-1 hyperparameter search on E1 only (Optuna)
 ├── run_experiments.py            run one or more methods, models and seeds
 ├── stress_v3.py                  faulty-node test for one method
 ├── run_paper_seeds_0_2.sh        seeds 0-2 of the three non-PDFL ring baselines
-├── make_jobs_v4.py, jobs_v4.txt  every other run of the article (940 jobs in total)
+├── make_jobs_v4.py, jobs_v4.txt  main study, fault tests and design study (940 jobs in total)
 ├── run_jobs_v4.sh                run jobs_v4.txt, 16 in parallel, restartable
+├── extra_studies_v5.py           one ablation, joining-order or sensitivity run
+├── run_v5_jobs.py                run all 792 of these runs in parallel, restartable
 └── *.py                          analysis and export scripts (see "Where each result comes from")
 ```
 
@@ -106,6 +109,28 @@ The dataset is chosen with environment variables; results go to `PDFL_RESULTS_DI
 `pdfl_peercheck`, `pdfl_nofilter`, `cwt_ewc`, `fedavg` and `fedprox` are further options
 kept in the code; they are not reported in the article.
 
+## Ablation, joining order and sensitivity
+
+`extra_studies_v5.py` changes one part of PDFL at a time, in a clean ring and with
+Gaussian noise of scale 1 on every model sent by Electrolyzer_3. All other settings stay
+as selected in the design study, and these runs were only reported, never used to choose
+a setting.
+
+| Study | Variants |
+|---|---|
+| `abl` (component ablation) | `full`, `no_verify` (copy every model), `fixed_blend` (alpha = 0.5 always), `uniform` (fallback weight 0.5), `no_fallback` (alpha = 0 when the check fails), `no_blend_check`, `no_bypass`, `no_cycleavg`, `scratch` (a joining node first trains alone from random weights) |
+| `order` (joining order) | `<method>@<order>` with method `pdfl`, `pdfl_scratch`, `cwt`, `cwt_robust`, `dfedavg` and order `o1234`, `o4321`, `o2413`, `o3142` |
+| `sens` (sensitivity) | calibration set `cal100`, `cal50`, `cal25`, `cal50band1` (one band only), `cal_local` (own validation split); tolerance `eps0.02`, `eps0.05`, `eps0.2`; bypass threshold `K1`, `K5` |
+
+The switches behind these variants are arguments of `run_pdfl` in `pdfl/strategies.py`
+(`adopt_all`, `fallback`, `verify_blend`, `join_init`) and of `fuse` in `pdfl/fusion.py`;
+their defaults give PDFL as described above.
+
+```bash
+PDFL_DATASET=controlled python extra_studies_v5.py --study abl --variant no_bypass \
+    --cond fault --model mlp --seed 0
+```
+
 ## Quick start
 
 ```bash
@@ -135,11 +160,12 @@ python hpo.py --model mlp --trials 15
 python hpo.py --model minitab --trials 15
 ```
 
-**2. Experiments (optional; about 940 jobs)**
+**2. Experiments (optional; about 1,730 jobs)**
 ```bash
 bash run_paper_seeds_0_2.sh                  # seeds 0-2 of cwt, dfedavg, dfedprox (+ default fault)
-python make_jobs_v4.py && bash run_jobs_v4.sh  # everything else; skips finished runs
+python make_jobs_v4.py && bash run_jobs_v4.sh  # main study and fault tests; skips finished runs
 python select_v3_config.py --model mlp --config C   # design study (one call per candidate config)
+python run_v5_jobs.py --workers 13           # ablation, joining order, sensitivity (792 runs)
 ```
 
 **3. Tables, numbers and figures**
@@ -153,9 +179,11 @@ python export_fault_alpha.py         # weights given to a faulty node's models
 python phase1_epochwise.py && PDFL_DATASET=nlr python phase1_epochwise.py
 python export_roundwise_excel.py && python export_phase_convergence.py
 python timing_v4.py && PDFL_DATASET=nlr python timing_v4.py   # on an idle machine
+python analyze_v5.py && python make_v5_tex.py   # ablation, joining-order and sensitivity tables
 cd paper_figures && python make_results_figures.py && python make_nlr_figures.py \
     && python make_v4_figures.py && python make_roundwise_figures.py
-cd kbs && python draw_kbs_diagrams.py && python plot_fault_alpha.py
+cd kbs && python draw_kbs_diagrams.py && python plot_fault_alpha.py \
+    && python plot_accuracy.py && python plot_phases.py
 ```
 
 `fault_fusion_log.py` reruns one faulty-node PDFL case with the full fusion log and
@@ -170,19 +198,26 @@ OMP_NUM_THREADS=2 PDFL_RESULTS_DIR=results_v3 python fault_fusion_log.py \
 
 | Article item | Script | Output |
 |---|---|---|
-| Node splits (Table 3) | `create_noniid_split.py`, `create_nrl_split.py` | `data_controlled/`, `data_nlr/` (needs the data) |
-| Main results (Table 4, Fig. 6) | `analyze_v4.py`; `paper_figures/make_results_figures.py`, `make_nlr_figures.py` | `results_v4_tables/main_all_datasets.csv` |
-| Paired Wilcoxon tests (Table 5) | `analyze_v4.py` | `results_v4_tables/paired_tests.csv` |
-| Round-wise learning (Fig. 7) | `paper_figures/make_results_figures.py` | `paper_figures/figs/fig_convergence.pdf` |
-| Design study (Table 6) | `select_v3_config.py` | `results_v3/selection*/` |
+| Schematic figures (Figs. 1, 3-6) | `paper_figures/kbs/draw_kbs_diagrams.py` | `paper_figures/kbs/figs/` |
+| Node splits (Table 4) | `create_noniid_split.py`, `create_nrl_split.py` | `data_controlled/`, `data_nlr/` (needs the data) |
+| Records held per phase (Fig. 7) | `paper_figures/kbs/plot_phases.py` | `paper_figures/kbs/figs/fig_phase_data.pdf` |
+| Main results (Table 5, Fig. 8) | `analyze_v4.py`; `paper_figures/kbs/plot_accuracy.py` | `results_v4_tables/main_all_datasets.csv`, `paper_figures/kbs/figs/fig_accuracy.pdf` |
+| Paired Wilcoxon tests (Table 6) | `analyze_v4.py` | `results_v4_tables/paired_tests.csv` |
+| Phase-wise results (Tables 7-8, Fig. 9) | `paper_numbers_v3.py`; `paper_figures/kbs/plot_phases.py` | `results_*/tables/paper_phasewise.csv`, `paper_figures/kbs/figs/fig_phasewise.pdf` |
+| Round-wise learning (Fig. 10) | `paper_figures/make_results_figures.py` | `paper_figures/figs/fig_convergence.pdf` |
+| Design study (Table 9) | `select_v3_config.py` | `results_v3/selection*/` |
 | Fusion weights and rule check | `export_fusion_alpha_beta.py`, `verify_fusion_rule.py`, `export_nodewise_weights.py` | `results_v4_tables/fusion_*.csv`, `nodewise_weights*` |
-| Faulty-node tests (Table 7) | `stress_v3.py`, `analyze_v4.py` | `results_v4_tables/stress_all.csv` |
-| Weights given to faulty models (Fig. 8) | `fault_fusion_log.py`, `export_fault_alpha.py`, `paper_figures/kbs/plot_fault_alpha.py` | `results_v4_tables/fault_alpha_beta_summary.csv` |
-| Forgetting and communication (Table 8) | `paper_numbers_v3.py`, `bytes_to_target.py` | `results_*/tables/` |
-| Forecasting (Table 9) | `analyze_v4.py` | `results_v4_tables/forecast_*.csv` |
+| Faulty-node tests (Table 10) | `stress_v3.py`, `analyze_v4.py` | `results_v4_tables/stress_all.csv` |
+| Weights given to faulty models (Fig. 11) | `fault_fusion_log.py`, `export_fault_alpha.py`, `paper_figures/kbs/plot_fault_alpha.py` | `results_v4_tables/fault_alpha_beta_summary.csv` |
+| Component ablation (Table 11) | `extra_studies_v5.py`, `analyze_v5.py`, `make_v5_tex.py` | `results_v5/*/abl/`, `results_v4_tables/v5_abl.csv`, `v5_ablation_events.csv` |
+| Joining order and start of a joining node (Table 12) | `extra_studies_v5.py`, `analyze_v5.py`, `make_v5_tex.py` | `results_v5/*/order/`, `results_v4_tables/v5_order.csv`, `v5_newcomer.csv` |
+| Calibration set and hyperparameters (Table 13) | `extra_studies_v5.py`, `analyze_v5.py`, `make_v5_tex.py` | `results_v5/*/sens/`, `results_v4_tables/v5_sens.csv` |
+| Forgetting and communication (Table 14) | `paper_numbers_v3.py`, `bytes_to_target.py` | `results_*/tables/` |
+| Eight-node ring (Fig. 12) | `paper_figures/kbs/plot_accuracy.py` | `paper_figures/kbs/figs/fig_scal8.pdf` |
+| Forecasting (Table 15) | `analyze_v4.py` | `results_v4_tables/forecast_*.csv` |
+| Schedule error (Fig. 13) | `analyze_v4.py`, `paper_figures/make_v4_figures.py` | `paper_figures/figs/fig_forecast_sched_err.pdf` |
 | Cost of the check | `timing_v4.py` | `results_v4_tables/timing_*.csv` |
 | Model size comparison | `arch_compare.py` | printed |
-| Schematic figures (Figs. 1-5) | `paper_figures/kbs/draw_kbs_diagrams.py` | `paper_figures/kbs/figs/` |
 | Supplementary tables and figures | `analyze_v4.py`, `phasewise_selected.py`, `pred_figure.py`, `paper_figures/*.py` | `results_*/tables/`, `paper_figures/figs/` |
 
 ## Protocol

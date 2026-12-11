@@ -47,7 +47,8 @@ def run_pdfl(model_name, seed=0, phase_configs=None, epsilon=None,
              always_accept=False, prox_mu=0.0, corrupt_node=None,
              handoff="fuse", ewc_lambda=0.0, ewc_decay=None, tag="pdfl",
              blend=None, fault="noise", fault_scale=1.0, bypass_after=None,
-             cycle_avg=None):
+             cycle_avg=None, adopt_all=False, fallback="blend",
+             verify_blend=True, join_init="ring"):
     """Sequential ring E1→E2→…→En→E1 with progressive node joining.
 
     Round-robin routing: within a round each node fuses the CURRENT round
@@ -73,6 +74,7 @@ def run_pdfl(model_name, seed=0, phase_configs=None, epsilon=None,
     if blend is None:                    # verified local update (v3): only
         blend = (config.POST_TRAIN_BLEND # for the fusion-based PDFL variants
                  and handoff == "fuse" and fusion_enabled)
+    abl = dict(adopt_all=adopt_all, fallback=fallback, verify_blend=verify_blend)
     if prox_mu == 0.0 and handoff == "fuse" and fusion_enabled:
         pm = config.RING_PROX_MU
         prox_mu = float(pm.get(model_name, 0.0) if isinstance(pm, dict) else pm)
@@ -90,6 +92,11 @@ def run_pdfl(model_name, seed=0, phase_configs=None, epsilon=None,
                 continue
             n = nodes[nid]
             eps_train = config.BOOTSTRAP_EPOCHS if phase == 1 else config.WARMUP_EPOCHS
+            if join_init == "scratch" and phase > 1:
+                # ablation: the newcomer trains from random weights on its own
+                # data (same budget as the Phase-1 bootstrap) and joins as a
+                # trained node, so it does not inherit the ring model
+                eps_train = config.BOOTSTRAP_EPOCHS
             if eps_train > 0:                    # no empty training calls
                 n.train_local(eps_train)
             latest_state[nid] = n.get_state()
@@ -176,7 +183,7 @@ def run_pdfl(model_name, seed=0, phase_configs=None, epsilon=None,
                                  weighting=weighting,
                                  mode=mode or config.FUSION_MODE,
                                  always_accept=always_accept,
-                                 alpha_override=alpha_ov)
+                                 alpha_override=alpha_ov, **abl)
                     entry.update({"Phase": phase, "Round": rnd, "Sender": peer_id})
                     fusion_rows.append(entry)
                     # ── bypass of a persistently useless predecessor ──────
@@ -199,7 +206,7 @@ def run_pdfl(model_name, seed=0, phase_configs=None, epsilon=None,
                         e2 = fuse(n, latest_state[hop2], epsilon=epsilon,
                                   weighting=weighting,
                                   mode=mode or config.FUSION_MODE,
-                                  always_accept=always_accept)
+                                  always_accept=always_accept, **abl)
                         e2.update({"Phase": phase, "Round": rnd,
                                    "Sender": hop2, "Bypass": True})
                         fusion_rows.append(e2)

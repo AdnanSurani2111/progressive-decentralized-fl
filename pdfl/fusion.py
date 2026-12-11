@@ -58,12 +58,18 @@ def fusion_alpha(local_r2: float, peer_r2: float) -> float:
 
 def fuse(node, peer_state, epsilon: float = None, weighting: str = "r2",
          mode: str = "verify", always_accept: bool = False,
-         alpha_override: float = None):
+         alpha_override: float = None, adopt_all: bool = False,
+         fallback: str = "blend", verify_blend: bool = True):
     """Apply the fusion rule at a receiving node. Returns a log dict.
 
     weighting: "r2"    -> inverse-error alpha (see module docstring)
                "equal" -> alpha = 0.5 (PDFL-Uniform ablation)
                "size"  -> alpha passed via alpha_override
+    Component ablations (defaults = PDFL):
+      adopt_all=True      -> no verification, every received model gets alpha = 1
+      fallback="none"     -> a model that fails the check gets alpha = 0 at once
+                             (no weighted blend is tried)
+      verify_blend=False  -> the fallback blend is kept without checking it
     """
     eps = config.FUSION_EPSILON if epsilon is None else epsilon
     local_r2 = node.fusion_r2()
@@ -74,6 +80,14 @@ def fuse(node, peer_state, epsilon: float = None, weighting: str = "r2",
              "Peer_Val_R2": round(peer_r2, 6), "Fused_Val_R2": None,
              "Alpha": None, "Beta": None, "Accepted": False, "Mode": mode,
              "Event": "reject"}
+
+    # ── ablation: no verification, every received model is taken whole ────
+    if adopt_all:
+        node.set_state({k: v.clone() for k, v in peer_state.items()})
+        node.reset_optimizer()
+        entry.update(Alpha=1.0, Beta=0.0, Fused_Val_R2=round(peer_r2, 6),
+                     Accepted=True, Event="adopt_unchecked")
+        return entry
 
     # ── initialization of a never-trained node ─────────────────────────────
     if getattr(node, "train_calls", 0) == 0:
@@ -100,6 +114,9 @@ def fuse(node, peer_state, epsilon: float = None, weighting: str = "r2",
                          Event="adopt")
             return entry
         # fallback: performance-weighted fusion, verified as usual
+        if fallback == "none":                   # ablation: reject at once
+            entry.update(Alpha=0.0, Beta=1.0, Event="reject")
+            return entry
     if alpha_override is not None:
         alpha = float(alpha_override)
     elif weighting == "equal":
@@ -116,7 +133,7 @@ def fuse(node, peer_state, epsilon: float = None, weighting: str = "r2",
     fused_s = node.fusion_score(fused)
     entry["Fused_Val_R2"] = round(fused_r2, 6)
     entry.update(Local_Score=round(local_s, 6), Fused_Score=round(fused_s, 6))
-    if always_accept:
+    if always_accept or not verify_blend:
         accept = True
     elif mode == "peer":
         accept = peer_r2 >= local_r2 - eps

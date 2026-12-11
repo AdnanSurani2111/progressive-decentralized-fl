@@ -1,0 +1,5 @@
+Node,R2,MAE,RMSE,End_R2,Cal_R2,Epochs_Run,Train_Calls,Dataset,Study,Variant,Cond,Model,Seed,Faulty
+Electrolyzer_1,0.5656771659851074,1.1962270736694336,2.130999119107276,-5.60306453704834,0.645407,450,61,controlled,abl,no_verify,fault,minitab,1,False
+Electrolyzer_2,0.5656771659851074,1.1962270736694336,2.130999119107276,-5.60306453704834,0.645407,300,60,controlled,abl,no_verify,fault,minitab,1,False
+Electrolyzer_3,0.8031793236732483,0.8009544014930725,1.434538735080475,-5.60306453704834,0.854367,200,40,controlled,abl,no_verify,fault,minitab,1,True
+Electrolyzer_4,-5.60306453704834,7.671487331390381,8.30901797224473,-5.60306453704834,-1000000.0,100,20,controlled,abl,no_verify,fault,minitab,1,False
